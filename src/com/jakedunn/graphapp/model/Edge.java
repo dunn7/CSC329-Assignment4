@@ -1,3 +1,10 @@
+/*
+Jake Dunn
+RAM ID: R02163731
+
+I certify that this submission is my own original work, with the assistance of ChatGPT.
+ */
+
 package com.jakedunn.graphapp.model;
 
 public class Edge {

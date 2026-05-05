@@ -1,3 +1,10 @@
+/*
+Jake Dunn
+RAM ID: R02163731
+
+I certify that this submission is my own original work, with the assistance of ChatGPT.
+ */
+
 package com.jakedunn.graphapp.model;
 
 import java.util.*;
@@ -23,8 +30,9 @@ public class Graph {
         edges.add(e);
 
         //Undirected Graph
-        adjacencyList.get(destination).add(new Edge(source, destination, weight));
-        adjacencyList.get(source).add(new Edge(destination, source, weight));
+        adjacencyList.get(source).add(new Edge(source, destination, weight));
+        adjacencyList.get(destination).add(new Edge(destination, source, weight));
+
     }
 
     public Vertex getVertexById(int id) {
@@ -60,5 +68,7 @@ public class Graph {
         for (Edge e : edges) {
             System.out.println(e);
         }
+
+        System.out.println();
     }
 }
